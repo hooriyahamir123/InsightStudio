@@ -1,0 +1,6 @@
+step,rows_removed,action,reason
+Parse,0,"Dates parsed as MM/DD/YYYY, numeric columns coerced",Explicit formats avoid silent day/month swaps
+Missing values,0,No missing values in the core fields,Re-checked on every import
+Postal code,0,Converted to 5-digit text (449 lost a leading zero),"Identifier, not a number"
+Duplicates,1,"Removed exact duplicate lines (same order, product and values; Row ID ignored)",Same Order ID + Product ID + values is a double entry
+Invalid values,0,"Removed Quantity <= 0, Discount outside [0,1] or Sales <= 0",Impossible values; none expected in this dataset
